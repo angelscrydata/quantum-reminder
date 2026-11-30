@@ -960,6 +960,11 @@ DTSTART:${startISO}
 DTEND:${endISO}
 SUMMARY:📩 You have one quantum mail!
 DESCRIPTION:The quantum wave function has decohered.\\n\\nYour reminder text:\\n"${message.replace(/\n/g, '\\n').replace(/"/g, '\\"')}"\\n\\nCoordinates mapped via Quantum Reminder Calculator.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📩 You have one quantum mail!
+TRIGGER:PT0S
+END:VALARM
 END:VEVENT
 END:VCALENDAR`;
       const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
